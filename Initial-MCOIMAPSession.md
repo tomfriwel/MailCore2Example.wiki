@@ -1,8 +1,8 @@
 ```
 MCOIMAPSession *imapSession = [[MCOIMAPSession alloc] init];
-[imapSession setHostname:@"imap.example.com"];
-[imapSession setPort:@"993"];
-[imapSession setUsername:@"UserName"];
-[imapSession setPassword:@"Password"];
-[imapSession setConnectionType:MCOConnectionTypeTLS];
+[imapSession setHostname:HOST_NAME];    // imap.example.com
+[imapSession setPort:IMAP_PORT];    // common:993
+[imapSession setUsername:USERNAME];
+[imapSession setPassword:PASSWORD];
+[imapSession setConnectionType:CONNECTION_TYPE];    // MCOConnectionType
 ```
